@@ -1,6 +1,6 @@
-# AI 产品经理课 · 模型评测 + RAG 课件
+# AI 产品经理课 · 模型评测 + RAG + 产品架构课件
 
-两份课件的网页源码，都是单文件 HTML，下载后双击 `index.html` 就能在浏览器里放映。
+三份课件的网页源码，都是单文件 HTML，下载后双击 `index.html` 就能在浏览器里放映。
 
 ## 模型选型与评测
 
@@ -12,6 +12,12 @@
 
 - 源码：`rag-knowledge-assistant/`
 - 在线看：https://rag-knowledge-assistant-inky.vercel.app
+- `index.html` 是课件本体，图片都已经打包在文件里。
+
+## 产品架构及产品搭建
+
+- 源码：`product-architecture-and-build/`
+- 在线看：https://w4d1-product-architecture.vercel.app
 - `index.html` 是课件本体，图片都已经打包在文件里。
 
 ## 怎么用
